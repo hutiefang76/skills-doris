@@ -1,0 +1,8 @@
+[doris]
+host = HOST
+port = 30930
+user = USER
+password = PASSWORD
+
+[defaults]
+schema = ods_mongo_magnolia_uat
